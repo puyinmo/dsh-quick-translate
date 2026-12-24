@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick translate",
+    "description": "Select text in a conversation and translate it in one click. Results open in the right sidebar. Uses anonymous machine translation (Bing/Google) by default, with an optional Smart translate switch that uses the current default model."
+  }
+}
